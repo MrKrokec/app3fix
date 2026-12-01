@@ -7,7 +7,7 @@ export default function Index() {
   const [search, setSearch] = useState('');
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(false);
-  const {router} = useRouter(); 
+  const router = useRouter();
 
   function getData() {
     setLoading(true);
